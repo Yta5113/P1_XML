@@ -1,0 +1,11 @@
+<!ELEMENT menu (item, item, item)>
+<!ATTLIST menu
+    restaurantName CDATA #REQUIRED
+    xmlns:xsi CDATA #IMPLIED
+    xsi:noNamespaceSchemaLocation CDATA #IMPLIED>
+
+<!ELEMENT item (name, price)>
+<!ATTLIST item itemNumber (1|2|3) #REQUIRED>
+
+<!ELEMENT name (#PCDATA)>
+<!ELEMENT price (#PCDATA)>
